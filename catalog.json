@@ -1,0 +1,21 @@
+{
+  "federal": [
+    {"id": "fz159", "title": "ФЗ-159 О дополнительных гарантиях детям-сиротам", "url": "https://base.garant.ru/10135206/", "priority": "core"},
+    {"id": "fz48", "title": "ФЗ-48 Об опеке и попечительстве", "url": "http://kremlin.ru/acts/bank/27263", "priority": "important"},
+    {"id": "fz293", "title": "ФЗ-293 О регистрации сирот по месту жительства", "url": "http://kremlin.ru", "priority": "important"},
+    {"id": "fz359", "title": "ФЗ-359 Выплаты студентам-сиротам", "url": "http://kremlin.ru", "priority": "important"},
+    {"id": "ks30p", "title": "Постановление КС РФ № 30-П (жильё)", "url": "http://publication.pravo.gov.ru", "priority": "reference"}
+  ],
+  "krym": [
+    {"id": "rk46", "title": "Закон РК № 46-ЗРК/2014 (жильё)", "url": "https://base.garant.ru/23703863/", "priority": "core"},
+    {"id": "sm774", "title": "Постановление Совмина Крыма № 774 (выплаты 23+)", "url": "https://base.garant.ru/411123030/", "priority": "important"},
+    {"id": "sm89", "title": "Постановление Совмина Крыма № 89 (субвенция)", "url": "http://publication.pravo.gov.ru/document/9100202502170003", "priority": "important"},
+    {"id": "sm536", "title": "Постановление Совмина Крыма № 536 (ЖКУ)", "url": "http://publication.pravo.gov.ru", "priority": "reference"}
+  ],
+  "portals": [
+    {"title": "Гарант", "url": "https://base.garant.ru"},
+    {"title": "КонсультантПлюс", "url": "https://www.consultant.ru"},
+    {"title": "Официальный портал правовой информации", "url": "http://publication.pravo.gov.ru"},
+    {"title": "Правительство Крыма", "url": "https://rk.gov.ru"}
+  ]
+}
