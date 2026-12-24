@@ -27,3 +27,4 @@ jobs:
           FALLBACK_MODEL: ${{ vars.FALLBACK_MODEL }}
           PROXY_URL: ""
         timeout-minutes: 350
+# update
