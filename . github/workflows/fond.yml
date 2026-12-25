@@ -1,4 +1,4 @@
-name:Fond Bot
+name: Fond Bot
   schedule:
     - cron: '0 */6 * * *'
   workflow_dispatch:
@@ -24,3 +24,7 @@ jobs:
           FALLBACK_BASE_URL: ${{ vars.FALLBACK_BASE_URL }}
           FALLBACK_MODEL: ${{ vars.FALLBACK_MODEL }}
           PROXY_URL: ""
+
+
+
+
