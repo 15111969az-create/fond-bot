@@ -1,4 +1,3 @@
-yaml
 name: Fond Bot
 on:
   schedule:
